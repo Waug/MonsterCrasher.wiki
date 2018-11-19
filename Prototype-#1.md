@@ -34,14 +34,14 @@ A creature must have an attack stat of 1 and a defense stat of 2.
 A creature must have a movement.
 Movement is defined relative to the owner player.
 Directions are defined as Illustrated
- >  ___ ___ ___
->  | FP| F | FS|
->  |___|___|___|
->  | P | H | S |
->  |___|___|___|
->  | BP| B | BS|
->  |___|___|___|
->        P1
+*    ___ ___ ___
+*   | FP| F | FS|
+*   |___|___|___|
+*   | P | H | S |
+*   |___|___|___|
+*   | BP| B | BS|
+*   |___|___|___|
+*         P1
  
 H = Home : The space creature is currently occupying
 F = Forward : The direction toward the opposing player
